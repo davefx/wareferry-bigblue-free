@@ -1,0 +1,1328 @@
+# Copyright (C) 2026 David Marín Carreño
+# This file is distributed under the GPLv3 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Wareferry for Bigblue 0.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wareferry-for-bigblue\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-23T06:34:18+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: wareferry-for-bigblue\n"
+
+#. Plugin Name of the plugin
+#: wareferry-for-bigblue.php
+msgid "Wareferry for Bigblue"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: wareferry-for-bigblue.php
+msgid "https://davefx.com/"
+msgstr ""
+
+#. Description of the plugin
+#: wareferry-for-bigblue.php
+msgid "Send WooCommerce orders to your Bigblue fulfilment warehouse and track them until delivery. Not affiliated with or endorsed by Bigblue."
+msgstr ""
+
+#. Author of the plugin
+#: wareferry-for-bigblue.php
+msgid "David Marín Carreño"
+msgstr ""
+
+#. Author URI of the plugin
+#: wareferry-for-bigblue.php
+msgid "https://davefx.com"
+msgstr ""
+
+#: src/Core/Admin/ConnectionTester.php:68
+msgid "Testing…"
+msgstr ""
+
+#: src/Core/Admin/ConnectionTester.php:69
+msgid "The test could not run."
+msgstr ""
+
+#: src/Core/Admin/ConnectionTester.php:81
+#: src/Core/Admin/OrderMetaBox.php:312
+#: src/Core/Family/MigrationAssistant.php:421
+#: src/Premium/Core/CostEstimates.php:180
+#: src/Premium/Core/MigrationPro.php:340
+#: src/Premium/Core/MigrationPro.php:357
+#: src/Premium/Core/ProductRegistrar.php:408
+#: src/Premium/Core/RoutingSettings.php:131
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: src/Core/Admin/ConnectionTester.php:99
+msgid "Connected. The credentials and account were accepted."
+msgstr ""
+
+#. translators: 1: error message from the fulfiller, 2: error code.
+#: src/Core/Admin/ConnectionTester.php:109
+#, php-format
+msgid "Connection failed: %1$s (%2$s)"
+msgstr ""
+
+#: src/Core/Admin/ConnectionTester.php:118
+msgid "Connection failed: the settings are incomplete or invalid."
+msgstr ""
+
+#: src/Core/Admin/OrderMetaBox.php:211
+msgid "Status:"
+msgstr ""
+
+#: src/Core/Admin/OrderMetaBox.php:214
+msgid "Reference:"
+msgstr ""
+
+#: src/Core/Admin/OrderMetaBox.php:218
+msgid "Warehouse order:"
+msgstr ""
+
+#: src/Core/Admin/OrderMetaBox.php:229
+msgid "Tracking:"
+msgstr ""
+
+#: src/Core/Admin/OrderMetaBox.php:243
+msgid "No product in this order is assigned to this warehouse."
+msgstr ""
+
+#: src/Core/Admin/OrderMetaBox.php:247
+msgid "Tracking history"
+msgstr ""
+
+#: src/Core/Admin/OrderMetaBox.php:267
+msgid "Send to warehouse"
+msgstr ""
+
+#: src/Core/Admin/OrderMetaBox.php:267
+msgid "Send again"
+msgstr ""
+
+#: src/Core/Admin/OrderMetaBox.php:270
+msgid "Refresh status"
+msgstr ""
+
+#: src/Core/Admin/OrderMetaBox.php:273
+msgid "Cancel at warehouse"
+msgstr ""
+
+#: src/Core/Admin/OrderMetaBox.php:318
+#: src/Premium/Core/MigrationPro.php:365
+msgid "Order not found."
+msgstr ""
+
+#: src/Core/Admin/OrderMetaBox.php:334
+msgid "Unknown action."
+msgstr ""
+
+#. translators: %s: fulfiller name.
+#: src/Core/Admin/SettingsIntegration.php:67
+#, php-format
+msgid "Send orders to your %s warehouse and follow them until delivery. Your fulfiller never gets access to your store: only the orders and fields it needs are sent."
+msgstr ""
+
+#: src/Core/Admin/SettingsIntegration.php:87
+msgid "Saved. Leave empty to keep it."
+msgstr ""
+
+#: src/Core/Admin/SettingsIntegration.php:97
+#: src/Core/Family/FamilyLayer.php:158
+msgid "Fulfilment"
+msgstr ""
+
+#: src/Core/Admin/SettingsIntegration.php:101
+#: src/Premium/Core/BatchReport.php:295
+msgid "Warehouse"
+msgstr ""
+
+#: src/Core/Admin/SettingsIntegration.php:105
+msgid "Delivery service"
+msgstr ""
+
+#: src/Core/Admin/SettingsIntegration.php:107
+msgid "Enter the code. Save valid credentials and a warehouse to choose from a list."
+msgstr ""
+
+#: src/Core/Admin/SettingsIntegration.php:114
+#: src/Core/Admin/SystemStatus.php:88
+msgid "Debug log"
+msgstr ""
+
+#: src/Core/Admin/SettingsIntegration.php:116
+msgid "Log every API request and response (personal data and secrets are masked)"
+msgstr ""
+
+#: src/Core/Admin/SettingsIntegration.php:118
+msgid "Logs are in WooCommerce → Status → Logs."
+msgstr ""
+
+#: src/Core/Admin/SettingsIntegration.php:121
+msgid "Connection"
+msgstr ""
+
+#: src/Core/Admin/SettingsIntegration.php:204
+msgid "Test connection"
+msgstr ""
+
+#: src/Core/Admin/SettingsIntegration.php:206
+msgid "Uses the saved settings: save your changes first."
+msgstr ""
+
+#: src/Core/Admin/SettingsIntegration.php:226
+msgid "— Select —"
+msgstr ""
+
+#: src/Core/Admin/SettingsIntegration.php:233
+msgid "Enter the code. Save valid credentials to choose from a list."
+msgstr ""
+
+#: src/Core/Admin/SystemStatus.php:85
+msgid "Version"
+msgstr ""
+
+#: src/Core/Admin/SystemStatus.php:86
+msgid "API"
+msgstr ""
+
+#: src/Core/Admin/SystemStatus.php:86
+msgid "Simulated warehouse"
+msgstr ""
+
+#: src/Core/Admin/SystemStatus.php:86
+msgid "Real API"
+msgstr ""
+
+#: src/Core/Admin/SystemStatus.php:87
+msgid "Settings present"
+msgstr ""
+
+#: src/Core/Admin/SystemStatus.php:88
+msgid "On"
+msgstr ""
+
+#: src/Core/Admin/SystemStatus.php:88
+msgid "Off"
+msgstr ""
+
+#: src/Core/Admin/SystemStatus.php:89
+msgid "Pending order checks"
+msgstr ""
+
+#. translators: 1: plugin name, 2: required PHP version, 3: current PHP version.
+#: src/Core/Compat/Dependencies.php:118
+#, php-format
+msgid "%1$s needs PHP %2$s or newer. This site runs PHP %3$s."
+msgstr ""
+
+#. translators: %s: plugin name.
+#: src/Core/Compat/Dependencies.php:127
+#, php-format
+msgid "%s needs WooCommerce. Please install and activate WooCommerce."
+msgstr ""
+
+#. translators: 1: plugin name, 2: required WooCommerce version, 3: installed WooCommerce version.
+#: src/Core/Compat/Dependencies.php:134
+#, php-format
+msgid "%1$s needs WooCommerce %2$s or newer. This site runs WooCommerce %3$s."
+msgstr ""
+
+#. translators: 1: number of products, 2: fulfiller id.
+#: src/Core/Family/Conflicts.php:123
+#, php-format
+msgid "%1$d product is assigned to \"%2$s\", but no active Wareferry plugin handles that fulfiller. Its orders are not sent to any warehouse."
+msgid_plural "%1$d products are assigned to \"%2$s\", but no active Wareferry plugin handles that fulfiller. Their orders are not sent to any warehouse."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Core/Family/Conflicts.php:133
+msgid "Show them"
+msgstr ""
+
+#: src/Core/Family/Conflicts.php:133
+msgid "Reassign them"
+msgstr ""
+
+#: src/Core/Family/FamilyLayer.php:206
+msgid "No product in this order is assigned to a warehouse."
+msgstr ""
+
+#: src/Core/Family/MigrationAssistant.php:58
+#: src/Core/Family/MigrationAssistant.php:59
+#: src/Core/Family/MigrationAssistant.php:245
+msgid "Wareferry: switch fulfiller"
+msgstr ""
+
+#: src/Core/Family/MigrationAssistant.php:246
+msgid "Choose which products move and where. Orders already sent stay with the fulfiller that received them; only new orders go to the new one."
+msgstr ""
+
+#. translators: %d: number of products.
+#: src/Core/Family/MigrationAssistant.php:257
+#, php-format
+msgid "%d product reassigned."
+msgid_plural "%d products reassigned."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Core/Family/MigrationAssistant.php:261
+#: src/Core/Products/ProductsListColumn.php:119
+msgid "Any fulfiller"
+msgstr ""
+
+#: src/Core/Family/MigrationAssistant.php:262
+#: src/Core/Family/MigrationAssistant.php:269
+#: src/Core/Products/ProductFields.php:81
+#: src/Core/Products/ProductFields.php:149
+#: src/Core/Products/ProductsListColumn.php:120
+msgid "Not sent to a warehouse"
+msgstr ""
+
+#. translators: %s: fulfiller id.
+#: src/Core/Family/MigrationAssistant.php:266
+#: src/Core/Products/ProductFields.php:124
+#: src/Core/Products/ProductsListColumn.php:97
+#, php-format
+msgid "%s (plugin not active)"
+msgstr ""
+
+#: src/Core/Family/MigrationAssistant.php:272
+msgid "Products now fulfilled by"
+msgstr ""
+
+#: src/Core/Family/MigrationAssistant.php:273
+msgid "In category"
+msgstr ""
+
+#: src/Core/Family/MigrationAssistant.php:279
+msgid "Any category"
+msgstr ""
+
+#: src/Core/Family/MigrationAssistant.php:285
+msgid "Move them to"
+msgstr ""
+
+#: src/Core/Family/MigrationAssistant.php:287
+#: src/Core/Family/MigrationAssistant.php:332
+msgid "Preview"
+msgstr ""
+
+#: src/Core/Family/MigrationAssistant.php:335
+msgid "No product matches."
+msgstr ""
+
+#. translators: 1: number of products, 2: current fulfiller, 3: new fulfiller.
+#: src/Core/Family/MigrationAssistant.php:342
+#, php-format
+msgid "%1$d product from \"%2$s\" to \"%3$s\"."
+msgid_plural "%1$d products from \"%2$s\" to \"%3$s\"."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of products.
+#: src/Core/Family/MigrationAssistant.php:351
+#, php-format
+msgid "%d product has no SKU, so the new fulfiller could not receive it. Add a SKU, or a SKU override for that fulfiller, before sending orders."
+msgid_plural "%d products have no SKU, so the new fulfiller could not receive them. Add a SKU, or a SKU override for that fulfiller, before sending orders."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Core/Family/MigrationAssistant.php:354
+#: src/Premium/Core/BatchReport.php:294
+#: templates/emails/wareferry-batches-expiring.php:48
+msgid "Product"
+msgstr ""
+
+#: src/Core/Family/MigrationAssistant.php:354
+msgid "SKU sent"
+msgstr ""
+
+#: src/Core/Family/MigrationAssistant.php:357
+msgid "Missing"
+msgstr ""
+
+#. translators: %d: number of products not listed.
+#: src/Core/Family/MigrationAssistant.php:363
+#, php-format
+msgid "And %d more."
+msgstr ""
+
+#. translators: %d: number of products.
+#: src/Core/Family/MigrationAssistant.php:378
+#, php-format
+msgid "Reassign %d product"
+msgid_plural "Reassign %d products"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Core/Family/MigrationAssistant.php:390
+msgid "Open shipments"
+msgstr ""
+
+#: src/Core/Family/MigrationAssistant.php:391
+msgid "A fulfiller's plugin can be retired once it has no open shipments: tracking of those orders keeps syncing only while it is active."
+msgstr ""
+
+#: src/Core/Family/MigrationAssistant.php:429
+msgid "Choose an active fulfiller."
+msgstr ""
+
+#: src/Core/Family/MorePlugins.php:56
+msgid "Hide"
+msgstr ""
+
+#: src/Core/Order/FulfilmentService.php:99
+msgid "This order has already been sent."
+msgstr ""
+
+#. translators: %s: the order reference, or the message from the warehouse or the store.
+#: src/Core/Order/FulfilmentService.php:107
+#: src/Core/Order/FulfilmentService.php:141
+#, php-format
+msgid "Not sent: %s"
+msgstr ""
+
+#. translators: %s: the order reference, or the message from the warehouse or the store.
+#: src/Core/Order/FulfilmentService.php:178
+#, php-format
+msgid "Sent to the warehouse (reference %s)."
+msgstr ""
+
+#: src/Core/Order/FulfilmentService.php:184
+msgid "Sent to the warehouse. Acceptance is checked automatically in the next minutes."
+msgstr ""
+
+#: src/Core/Order/FulfilmentService.php:196
+msgid "There is nothing to check for this order."
+msgstr ""
+
+#: src/Core/Order/FulfilmentService.php:211
+msgid "The warehouse does not show the order yet. It will be checked again before anything is sent again."
+msgstr ""
+
+#: src/Core/Order/FulfilmentService.php:216
+msgid "The warehouse never received the order. You can send it again."
+msgstr ""
+
+#: src/Core/Order/FulfilmentService.php:220
+msgid "The warehouse never received the order."
+msgstr ""
+
+#. translators: %s: the order reference, or the message from the warehouse or the store.
+#: src/Core/Order/FulfilmentService.php:227
+#, php-format
+msgid "Could not check the order: %s"
+msgstr ""
+
+#: src/Core/Order/FulfilmentService.php:252
+msgid "This warehouse does not allow cancelling orders through its API."
+msgstr ""
+
+#: src/Core/Order/FulfilmentService.php:256
+msgid "This order cannot be cancelled at the warehouse in its current state."
+msgstr ""
+
+#. translators: %s: the order reference, or the message from the warehouse or the store.
+#: src/Core/Order/FulfilmentService.php:264
+#, php-format
+msgid "The warehouse did not cancel the order: %s"
+msgstr ""
+
+#: src/Core/Order/FulfilmentService.php:271
+#: src/Core/Order/FulfilmentService.php:276
+msgid "Cancelled at the warehouse."
+msgstr ""
+
+#: src/Core/Order/FulfilmentService.php:308
+msgid "Held back by a customisation on this site."
+msgstr ""
+
+#. translators: %s: the order reference, or the message from the warehouse or the store.
+#: src/Core/Order/FulfilmentService.php:366
+#, php-format
+msgid "No clear answer from the warehouse (%s). The order status will be checked automatically before anything is sent again."
+msgstr ""
+
+#: src/Core/Order/FulfilmentService.php:370
+msgid "No clear answer from the warehouse. The order will be checked automatically."
+msgstr ""
+
+#. translators: %s: the order reference, or the message from the warehouse or the store.
+#: src/Core/Order/FulfilmentService.php:381
+#: src/Core/Order/FulfilmentService.php:413
+#, php-format
+msgid "The warehouse rejected the order: %s"
+msgstr ""
+
+#. translators: %s: the order reference, or the message from the warehouse or the store.
+#: src/Core/Order/FulfilmentService.php:386
+#, php-format
+msgid "Rejected: %s"
+msgstr ""
+
+#. translators: %s: the order reference, or the message from the warehouse or the store.
+#: src/Core/Order/FulfilmentService.php:407
+#, php-format
+msgid "Accepted by the warehouse (warehouse order %s)."
+msgstr ""
+
+#. translators: %s: the order reference, or the message from the warehouse or the store.
+#: src/Core/Order/FulfilmentService.php:418
+#, php-format
+msgid "The warehouse reports a problem: %s"
+msgstr ""
+
+#: src/Core/Order/FulfilmentService.php:473
+msgid "Delivered."
+msgstr ""
+
+#: src/Core/Order/FulfilmentService.php:475
+msgid "Shipped by the warehouse."
+msgstr ""
+
+#: src/Core/Order/FulfilmentState.php:90
+msgid "Not sent"
+msgstr ""
+
+#: src/Core/Order/FulfilmentState.php:91
+msgid "Sending"
+msgstr ""
+
+#: src/Core/Order/FulfilmentState.php:92
+msgid "Sent, awaiting acceptance"
+msgstr ""
+
+#: src/Core/Order/FulfilmentState.php:93
+msgid "Accepted by the warehouse"
+msgstr ""
+
+#: src/Core/Order/FulfilmentState.php:94
+msgid "Shipped"
+msgstr ""
+
+#: src/Core/Order/FulfilmentState.php:95
+msgid "Delivered"
+msgstr ""
+
+#: src/Core/Order/FulfilmentState.php:96
+msgid "Failed"
+msgstr ""
+
+#: src/Core/Order/FulfilmentState.php:97
+msgid "Needs attention"
+msgstr ""
+
+#: src/Core/Order/FulfilmentState.php:98
+msgid "Cancelled"
+msgstr ""
+
+#: src/Core/Order/OrderMapper.php:105
+msgid "Choose a warehouse and a delivery service in the plugin settings first."
+msgstr ""
+
+#: src/Core/Order/OrderMapper.php:111
+msgid "No product in this order is assigned to this warehouse (see \"Fulfilled by\" on each product)."
+msgstr ""
+
+#. translators: %s: product names.
+#: src/Core/Order/OrderMapper.php:155
+#, php-format
+msgid "These products have no SKU, so the warehouse cannot identify them: %s."
+msgstr ""
+
+#: src/Core/Order/OrderMapper.php:226
+msgid "it did not return a list of order lines."
+msgstr ""
+
+#: src/Core/Order/OrderMapper.php:230
+msgid "Not sent to the warehouse: a customisation removed every line."
+msgstr ""
+
+#: src/Core/Order/OrderMapper.php:235
+msgid "the list contains something that is not an order line."
+msgstr ""
+
+#: src/Core/Order/OrderMapper.php:239
+msgid "every line needs a SKU and a quantity of at least 1."
+msgstr ""
+
+#. translators: 1: hook name, 2: what is wrong.
+#: src/Core/Order/OrderMapper.php:253
+#, php-format
+msgid "A customisation of the order lines (%1$s) cannot be used: %2$s"
+msgstr ""
+
+#: src/Core/Order/OrderMapper.php:332
+msgid "The order has no delivery address."
+msgstr ""
+
+#. translators: 1: fulfiller name, 2: REST API key descriptions.
+#: src/Core/Plugin.php:441
+#, php-format
+msgid "This store has WooCommerce REST API keys that look like %1$s's own connector: %2$s."
+msgstr ""
+
+#: src/Core/Plugin.php:446
+msgid "If that connector is still pulling orders, it and this plugin will both send the same orders. Use only one. With this plugin your fulfiller does not need those keys: you can revoke them in WooCommerce → Settings → Advanced → REST API."
+msgstr ""
+
+#. translators: 1: fulfiller name, 2: where the data goes.
+#: src/Core/Privacy/PrivacyPolicy.php:65
+#, php-format
+msgid "Orders fulfilled by %1$s are sent to %2$s so they can be picked, packed and delivered. For each of those orders we send the recipient's name, delivery address, phone number and email address, and the products and quantities to ship. We do not send other orders, other customers or your order history, and %1$s has no access to our store. Nothing is sent while you browse the store or check out."
+msgstr ""
+
+#. translators: 1: fulfiller name, 2: where the data goes.
+#: src/Core/Privacy/PrivacyPolicy.php:81
+#, php-format
+msgid "Orders fulfilled by %1$s are sent to %2$s so they can be picked, packed and delivered. For each of those orders we send the recipient's name and delivery address, and the products and quantities to ship."
+msgstr ""
+
+#: src/Core/Privacy/PrivacyPolicy.php:91
+msgid "We also send the recipient's phone number, which the carrier needs for the delivery."
+msgstr ""
+
+#: src/Core/Privacy/PrivacyPolicy.php:93
+msgid "If the store has enabled it, we also send the recipient's phone number, for the carrier."
+msgstr ""
+
+#: src/Core/Privacy/PrivacyPolicy.php:97
+msgid "We also send the recipient's email address."
+msgstr ""
+
+#: src/Core/Privacy/PrivacyPolicy.php:99
+msgid "If the store has enabled it, we also send the recipient's email address, for delivery updates."
+msgstr ""
+
+#. translators: %s: fulfiller name.
+#: src/Core/Privacy/PrivacyPolicy.php:104
+#, php-format
+msgid "We do not send other orders, other customers or your order history, and %s has no access to our store. Nothing is sent while you browse the store or check out."
+msgstr ""
+
+#: src/Core/Products/ProductFields.php:80
+msgid "— No change —"
+msgstr ""
+
+#: src/Core/Products/ProductFields.php:84
+#: src/Core/Products/ProductFields.php:148
+#: src/Core/Products/ProductFields.php:225
+#: src/Core/Products/ProductsListColumn.php:54
+msgid "Fulfilled by"
+msgstr ""
+
+#: src/Core/Products/ProductFields.php:152
+msgid "The warehouse that stores and ships this product. Orders send each product to its warehouse only."
+msgstr ""
+
+#. translators: %s: fulfiller name.
+#: src/Core/Products/ProductFields.php:168
+#: src/Core/Products/ProductFields.php:240
+#, php-format
+msgid "SKU at %s"
+msgstr ""
+
+#: src/Core/Products/ProductFields.php:172
+msgid "Only if this warehouse knows the product by a code other than its SKU."
+msgstr ""
+
+#: src/Core/Products/ProductFields.php:226
+msgid "Same as parent"
+msgstr ""
+
+#: src/Fulfiller/BigblueClient.php:506
+msgid "The primary warehouse of your Bigblue integration"
+msgstr ""
+
+#: src/Fulfiller/BigblueFulfiller.php:66
+msgid "Bigblue account"
+msgstr ""
+
+#: src/Fulfiller/BigblueFulfiller.php:68
+msgid "In the Bigblue app, go to Apps → Integrations, click \"Use our API\" and create an integration for this store. Its settings decide the primary warehouse and whether orders go to the warehouse automatically. Bigblue has no test environment: every request acts on your real account, so try it first with automatic fulfilment turned off."
+msgstr ""
+
+#: src/Fulfiller/BigblueFulfiller.php:71
+msgid "API key"
+msgstr ""
+
+#: src/Fulfiller/BigblueFulfiller.php:73
+msgid "Bigblue shows it only once, when you create the integration. Revoke it in Bigblue if you stop using the plugin."
+msgstr ""
+
+#: src/Fulfiller/BigblueFulfiller.php:76
+msgid "Tenant code (optional)"
+msgstr ""
+
+#: src/Fulfiller/BigblueFulfiller.php:78
+msgid "The four characters your Bigblue product IDs start with. Leave it empty: the plugin reads it from your catalogue. You only need it while your catalogue is empty."
+msgstr ""
+
+#: src/Fulfiller/BigblueFulfiller.php:81
+msgid "Customer email"
+msgstr ""
+
+#: src/Fulfiller/BigblueFulfiller.php:83
+#: src/Fulfiller/BigblueFulfiller.php:90
+msgid "Send it to Bigblue with each order"
+msgstr ""
+
+#: src/Fulfiller/BigblueFulfiller.php:85
+msgid "Bigblue does not need it to ship. It uses it for shipping notifications."
+msgstr ""
+
+#: src/Fulfiller/BigblueFulfiller.php:88
+msgid "Customer phone"
+msgstr ""
+
+#: src/Fulfiller/BigblueFulfiller.php:92
+msgid "Bigblue does not need it to ship. Turn it on if your carriers ask for it: some use it for delivery updates."
+msgstr ""
+
+#: src/Fulfiller/BigblueFulfiller.php:163
+msgid "Bigblue's API servers (api.bigblue.co)"
+msgstr ""
+
+#: src/Premium/Core/Automation.php:80
+msgid "Never (send by hand)"
+msgstr ""
+
+#: src/Premium/Core/Automation.php:88
+msgid "Automation (Pro)"
+msgstr ""
+
+#: src/Premium/Core/Automation.php:92
+msgid "Send automatically when the order is"
+msgstr ""
+
+#: src/Premium/Core/Automation.php:96
+msgid "Usually \"Processing\": paid and ready to ship."
+msgstr ""
+
+#: src/Premium/Core/Automation.php:99
+msgid "Automatic tracking"
+msgstr ""
+
+#: src/Premium/Core/Automation.php:101
+msgid "Check sent orders every two hours until they are delivered"
+msgstr ""
+
+#: src/Premium/Core/Automation.php:105
+msgid "Complete on delivery"
+msgstr ""
+
+#: src/Premium/Core/Automation.php:107
+msgid "Mark the order as completed when all its shipments are delivered"
+msgstr ""
+
+#: src/Premium/Core/Automation.php:227
+msgid "All shipments delivered."
+msgstr ""
+
+#: src/Premium/Core/BatchPanel.php:145
+#: src/Premium/Core/StockSync.php:160
+msgid "Minimum shelf life to sell (days)"
+msgstr ""
+
+#: src/Premium/Core/BatchPanel.php:147
+msgid "Store setting"
+msgstr ""
+
+#: src/Premium/Core/BatchPanel.php:150
+msgid "Batches expiring sooner do not count as stock. Leave empty to use the store setting."
+msgstr ""
+
+#. translators: %s: fulfiller name.
+#: src/Premium/Core/BatchPanel.php:168
+#, php-format
+msgid "Batches at %s"
+msgstr ""
+
+#: src/Premium/Core/BatchPanel.php:173
+msgid "Not synced yet. Batches appear after the next stock sync."
+msgstr ""
+
+#. translators: %s: date and time.
+#: src/Premium/Core/BatchPanel.php:180
+#, php-format
+msgid "Last sync: %s"
+msgstr ""
+
+#: src/Premium/Core/BatchPanel.php:186
+msgid "No stock in this warehouse."
+msgstr ""
+
+#: src/Premium/Core/BatchPanel.php:191
+#: src/Premium/Core/BatchReport.php:296
+#: templates/emails/wareferry-batches-expiring.php:49
+msgid "Batch"
+msgstr ""
+
+#: src/Premium/Core/BatchPanel.php:191
+#: src/Premium/Core/BatchReport.php:297
+msgid "Lot"
+msgstr ""
+
+#: src/Premium/Core/BatchPanel.php:191
+#: src/Premium/Core/BatchReport.php:298
+#: templates/emails/wareferry-batches-expiring.php:50
+msgid "Expiry"
+msgstr ""
+
+#: src/Premium/Core/BatchPanel.php:191
+#: src/Premium/Core/BatchReport.php:299
+#: templates/emails/wareferry-batches-expiring.php:51
+msgid "Days left"
+msgstr ""
+
+#: src/Premium/Core/BatchPanel.php:191
+#: src/Premium/Core/BatchReport.php:243
+#: src/Premium/Core/BatchReport.php:300
+msgid "State"
+msgstr ""
+
+#: src/Premium/Core/BatchPanel.php:191
+#: src/Premium/Core/BatchReport.php:301
+msgid "Available"
+msgstr ""
+
+#: src/Premium/Core/BatchPanel.php:191
+#: src/Premium/Core/BatchReport.php:302
+msgid "Reserved"
+msgstr ""
+
+#: src/Premium/Core/BatchPanel.php:219
+#: src/Premium/Core/BatchReport.php:213
+msgid "Defective"
+msgstr ""
+
+#: src/Premium/Core/BatchPanel.php:220
+#: src/Premium/Core/BatchReport.php:214
+msgid "Damaged"
+msgstr ""
+
+#: src/Premium/Core/BatchPanel.php:221
+#: src/Premium/Core/BatchReport.php:215
+msgid "Pending inspection"
+msgstr ""
+
+#: src/Premium/Core/BatchPanel.php:229
+#: src/Premium/Core/BatchReport.php:212
+msgid "OK"
+msgstr ""
+
+#: src/Premium/Core/BatchPanel.php:230
+#: src/Premium/Core/BatchReport.php:209
+msgid "Expiring soon"
+msgstr ""
+
+#: src/Premium/Core/BatchPanel.php:231
+#: src/Premium/Core/BatchReport.php:210
+msgid "Sell-by date reached"
+msgstr ""
+
+#: src/Premium/Core/BatchPanel.php:232
+#: src/Premium/Core/BatchReport.php:211
+msgid "Expired"
+msgstr ""
+
+#. translators: %s: fulfiller name.
+#: src/Premium/Core/BatchReport.php:72
+#: src/Premium/Core/BatchReport.php:238
+#, php-format
+msgid "%s batches"
+msgstr ""
+
+#: src/Premium/Core/BatchReport.php:208
+msgid "Any state"
+msgstr ""
+
+#: src/Premium/Core/BatchReport.php:239
+msgid "Batches as of the last stock sync. Days left are counted from today."
+msgstr ""
+
+#: src/Premium/Core/BatchReport.php:242
+msgid "Expires within (days)"
+msgstr ""
+
+#: src/Premium/Core/BatchReport.php:248
+msgid "Batch or lot"
+msgstr ""
+
+#: src/Premium/Core/BatchReport.php:249
+msgid "Filter"
+msgstr ""
+
+#: src/Premium/Core/BatchReport.php:250
+msgid "Export CSV"
+msgstr ""
+
+#: src/Premium/Core/BatchReport.php:258
+msgid "No batches match. Batches appear after the first stock sync."
+msgstr ""
+
+#: src/Premium/Core/BatchReport.php:370
+msgid "You are not allowed to export batches."
+msgstr ""
+
+#: src/Premium/Core/BestBefore.php:60
+msgid "Best-before date"
+msgstr ""
+
+#: src/Premium/Core/BestBefore.php:62
+msgid "Show \"Best before\" on product pages"
+msgstr ""
+
+#: src/Premium/Core/BestBefore.php:64
+msgid "The earliest expiry among the batches that can be sold. The warehouse may ship a later batch."
+msgstr ""
+
+#. translators: %s: fulfiller name.
+#: src/Premium/Core/BulkActions.php:62
+#, php-format
+msgid "Send to %s"
+msgstr ""
+
+#. translators: %s: fulfiller name.
+#: src/Premium/Core/BulkActions.php:64
+#, php-format
+msgid "Refresh %s status"
+msgstr ""
+
+#. translators: 1: number of orders, 2: fulfiller name.
+#: src/Premium/Core/BulkActions.php:118
+#, php-format
+msgid "%1$d order queued for %2$s. It is processed in the background."
+msgid_plural "%1$d orders queued for %2$s. They are processed in the background."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Premium/Core/CostEstimates.php:86
+msgid "This warehouse does not offer cost estimates."
+msgstr ""
+
+#. translators: %s: error message.
+#: src/Premium/Core/CostEstimates.php:102
+#, php-format
+msgid "No estimate: %s"
+msgstr ""
+
+#: src/Premium/Core/CostEstimates.php:146
+msgid "Estimated cost:"
+msgstr ""
+
+#: src/Premium/Core/CostEstimates.php:168
+msgid "Estimate cost"
+msgstr ""
+
+#: src/Premium/Core/CostEstimates.php:168
+msgid "Estimate again"
+msgstr ""
+
+#. translators: %s: fulfiller name.
+#: src/Premium/Core/ExpiryEmail.php:58
+#, php-format
+msgid "%s batches expiring"
+msgstr ""
+
+#: src/Premium/Core/ExpiryEmail.php:59
+msgid "Weekly list of batches about to expire, or expired, that still have stock in the warehouse."
+msgstr ""
+
+#: src/Premium/Core/ExpiryEmail.php:74
+msgid "[{site_title}]: {fulfiller} batches expiring"
+msgstr ""
+
+#: src/Premium/Core/ExpiryEmail.php:81
+msgid "Batches expiring at {fulfiller}"
+msgstr ""
+
+#: src/Premium/Core/ExpiryEmail.php:100
+msgid "Recipient(s)"
+msgstr ""
+
+#. translators: %s: default recipient.
+#: src/Premium/Core/ExpiryEmail.php:103
+#, php-format
+msgid "Comma-separated. Defaults to %s."
+msgstr ""
+
+#: src/Premium/Core/ExpiryEmail.php:110
+msgid "Alert window (days)"
+msgstr ""
+
+#: src/Premium/Core/ExpiryEmail.php:114
+msgid "Batches expiring within this many days are listed."
+msgstr ""
+
+#: src/Premium/Core/MigrationPro.php:65
+msgid "Apply on (optional)"
+msgstr ""
+
+#: src/Premium/Core/MigrationPro.php:66
+msgid "Leave empty to reassign now. A date schedules it for that day at 00:00."
+msgstr ""
+
+#: src/Premium/Core/MigrationPro.php:89
+msgid "The date must be in the future. Nothing was scheduled."
+msgstr ""
+
+#. translators: %s: date.
+#: src/Premium/Core/MigrationPro.php:93
+#, php-format
+msgid "Switch scheduled for %s."
+msgstr ""
+
+#. translators: %s: message from the old fulfiller.
+#: src/Premium/Core/MigrationPro.php:223
+#, php-format
+msgid "Not re-sent: the order could not be cancelled at the current fulfiller (%s)."
+msgstr ""
+
+#. translators: %s: message from the old fulfiller.
+#. translators: %s: message from the new fulfiller.
+#: src/Premium/Core/MigrationPro.php:223
+#: src/Premium/Core/MigrationPro.php:252
+msgid "its plugin is not active"
+msgstr ""
+
+#. translators: 1: old fulfiller, 2: new fulfiller.
+#: src/Premium/Core/MigrationPro.php:245
+#, php-format
+msgid "Moved from %1$s to %2$s by the migration assistant."
+msgstr ""
+
+#: src/Premium/Core/MigrationPro.php:250
+msgid "Cancelled at the old fulfiller and sent to the new one."
+msgstr ""
+
+#. translators: %s: message from the new fulfiller.
+#: src/Premium/Core/MigrationPro.php:252
+#, php-format
+msgid "Cancelled at the old fulfiller, but not sent to the new one (%s). Send it from the order screen."
+msgstr ""
+
+#: src/Premium/Core/MigrationPro.php:267
+msgid "Scheduled switches"
+msgstr ""
+
+#: src/Premium/Core/MigrationPro.php:279
+msgid "Cancel"
+msgstr ""
+
+#: src/Premium/Core/MigrationPro.php:298
+msgid "Orders not picked yet"
+msgstr ""
+
+#. translators: 1: old fulfiller, 2: new fulfiller.
+#: src/Premium/Core/MigrationPro.php:300
+#, php-format
+msgid "These orders were sent to %1$s and not picked yet. Each can be cancelled there and sent to %2$s. Do it only once the stock is at %2$s."
+msgstr ""
+
+#: src/Premium/Core/MigrationPro.php:303
+msgid "None."
+msgstr ""
+
+#. translators: %s: new fulfiller.
+#: src/Premium/Core/MigrationPro.php:326
+#, php-format
+msgid "Cancel and send to %s"
+msgstr ""
+
+#: src/Premium/Core/MigrationPro.php:345
+msgid "Scheduled switch cancelled."
+msgstr ""
+
+#: src/Premium/Core/PartialShipmentEmail.php:52
+msgid "Order partially shipped"
+msgstr ""
+
+#: src/Premium/Core/PartialShipmentEmail.php:53
+msgid "Sent to the customer when part of an order split between warehouses ships while the rest has not yet."
+msgstr ""
+
+#: src/Premium/Core/PartialShipmentEmail.php:80
+msgid "Part of your {site_title} order #{order_number} has shipped"
+msgstr ""
+
+#: src/Premium/Core/PartialShipmentEmail.php:87
+msgid "Part of your order is on its way"
+msgstr ""
+
+#: src/Premium/Core/ProductRegistrar.php:197
+msgid "This warehouse does not accept products through its API."
+msgstr ""
+
+#. translators: %s: the fulfiller's product id.
+#: src/Premium/Core/ProductRegistrar.php:206
+#, php-format
+msgid "Registered (warehouse id %s)."
+msgstr ""
+
+#. translators: %s: the fulfiller's product id.
+#: src/Premium/Core/ProductRegistrar.php:206
+msgid "Registered."
+msgstr ""
+
+#. translators: %s: error message.
+#: src/Premium/Core/ProductRegistrar.php:213
+#, php-format
+msgid "Not registered: %s"
+msgstr ""
+
+#: src/Premium/Core/ProductRegistrar.php:247
+msgid "HS code"
+msgstr ""
+
+#: src/Premium/Core/ProductRegistrar.php:250
+msgid "Customs tariff code, for cross-border shipments and product registration at the warehouse."
+msgstr ""
+
+#: src/Premium/Core/ProductRegistrar.php:256
+msgid "Country of origin"
+msgstr ""
+
+#: src/Premium/Core/ProductRegistrar.php:260
+msgid "Two-letter code of the country where the product was made."
+msgstr ""
+
+#: src/Premium/Core/ProductRegistrar.php:266
+msgid "Shelf life (days)"
+msgstr ""
+
+#: src/Premium/Core/ProductRegistrar.php:271
+msgid "Set it for products with an expiry date: the warehouse then manages them by batch and expiry. Leave empty otherwise."
+msgstr ""
+
+#: src/Premium/Core/ProductRegistrar.php:277
+msgid "Name in Chinese"
+msgstr ""
+
+#: src/Premium/Core/ProductRegistrar.php:280
+msgid "Some warehouses ask for it when registering products. The product name is used if empty."
+msgstr ""
+
+#. translators: 1: field name, 2: fulfiller name.
+#: src/Premium/Core/ProductRegistrar.php:306
+#, php-format
+msgid "%1$s (%2$s)"
+msgstr ""
+
+#. translators: %s: fulfiller name.
+#: src/Premium/Core/ProductRegistrar.php:392
+#: src/Premium/Core/ProductRegistrar.php:431
+#, php-format
+msgid "Register at %s"
+msgstr ""
+
+#: src/Premium/Core/Router.php:231
+msgid "Order lines routed to their fulfillers by the routing rules."
+msgstr ""
+
+#: src/Premium/Core/RoutingSettings.php:45
+#: src/Premium/Core/RoutingSettings.php:101
+msgid "Wareferry routing"
+msgstr ""
+
+#: src/Premium/Core/RoutingSettings.php:102
+msgid "For products stocked at more than one fulfiller (\"Also stocked at\" on the product), these rules decide which one ships each order line. Products with a single fulfiller are not affected."
+msgstr ""
+
+#: src/Premium/Core/RoutingSettings.php:106
+msgid "Routing rules saved."
+msgstr ""
+
+#: src/Premium/Core/RoutingSettings.php:112
+msgid "Fulfiller"
+msgstr ""
+
+#: src/Premium/Core/RoutingSettings.php:112
+msgid "Priority (lower first)"
+msgstr ""
+
+#: src/Premium/Core/RoutingSettings.php:112
+msgid "Serves only these countries"
+msgstr ""
+
+#: src/Premium/Core/RoutingSettings.php:117
+msgid "Any country, e.g. ES, PT, FR"
+msgstr ""
+
+#: src/Premium/Core/RoutingSettings.php:121
+msgid "Prefer a fulfiller that has enough stock (from the last stock sync)"
+msgstr ""
+
+#: src/Premium/Core/RoutingSettings.php:171
+msgid "Also stocked at"
+msgstr ""
+
+#: src/Premium/Core/RoutingSettings.php:176
+msgid "Other fulfillers that hold this product. The routing rules choose which one ships each order."
+msgstr ""
+
+#: src/Premium/Core/StockSync.php:149
+msgid "Stock (Pro)"
+msgstr ""
+
+#: src/Premium/Core/StockSync.php:153
+msgid "Stock sync"
+msgstr ""
+
+#: src/Premium/Core/StockSync.php:155
+msgid "Set the stock of fulfilled products from the warehouse every hour"
+msgstr ""
+
+#: src/Premium/Core/StockSync.php:157
+msgid "Only products assigned to this warehouse that manage stock. Units in orders not yet accepted by the warehouse are subtracted."
+msgstr ""
+
+#: src/Premium/Core/StockSync.php:164
+msgid "Batches expiring sooner stop counting as stock. Each product can override it. Products without expiry dates are not affected."
+msgstr ""
+
+#: src/Premium/Core/Traceability.php:223
+msgid "Shipped batches"
+msgstr ""
+
+#: src/Premium/Core/Traceability.php:245
+msgid "Recall: orders that received a batch"
+msgstr ""
+
+#: src/Premium/Core/Traceability.php:247
+msgid "Batch number"
+msgstr ""
+
+#: src/Premium/Core/Traceability.php:248
+msgid "Find orders"
+msgstr ""
+
+#: src/Premium/Core/Traceability.php:258
+msgid "No shipped order is recorded with this batch."
+msgstr ""
+
+#: src/Premium/Core/Traceability.php:262
+msgid "Order"
+msgstr ""
+
+#: src/Premium/Core/Traceability.php:262
+msgid "Date"
+msgstr ""
+
+#: src/Premium/Core/Traceability.php:262
+msgid "Customer"
+msgstr ""
+
+#: src/Premium/Core/Traceability.php:262
+#: templates/emails/wareferry-batches-expiring.php:52
+msgid "Units"
+msgstr ""
+
+#: src/Premium/Core/WarehouseRules.php:55
+msgid "Warehouses by destination"
+msgstr ""
+
+#: src/Premium/Core/WarehouseRules.php:59
+msgid "One line per extra warehouse: its code, a colon, and the shipping countries it serves. Other countries use the warehouse above. Stock sync adds up every warehouse listed."
+msgstr ""
+
+#. translators: 1: number of days, 2: fulfiller name.
+#: templates/emails/plain/wareferry-batches-expiring.php:25
+#: templates/emails/wareferry-batches-expiring.php:32
+#, php-format
+msgid "These batches expire within %1$d day, or have expired, and still have stock at %2$s."
+msgid_plural "These batches expire within %1$d days, or have expired, and still have stock at %2$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: product, 2: batch, 3: expiry date, 4: days left, 5: units.
+#: templates/emails/plain/wareferry-batches-expiring.php:40
+#, php-format
+msgid "- %1$s, batch %2$s: expires %3$s (%4$s days), %5$d units"
+msgstr ""
+
+#. translators: %s: customer first name.
+#: templates/emails/plain/wareferry-partially-shipped.php:19
+#: templates/emails/wareferry-partially-shipped.php:28
+#, php-format
+msgid "Hi %s,"
+msgstr ""
+
+#: templates/emails/plain/wareferry-partially-shipped.php:20
+#: templates/emails/wareferry-partially-shipped.php:31
+msgid "Part of your order has shipped. The rest ships separately, and we will let you know when it does."
+msgstr ""
+
+#: templates/emails/plain/wareferry-partially-shipped.php:22
+#: templates/emails/wareferry-partially-shipped.php:33
+msgid "On its way"
+msgstr ""
+
+#: templates/emails/plain/wareferry-partially-shipped.php:28
+#: templates/emails/wareferry-partially-shipped.php:41
+msgid "Tracking"
+msgstr ""
+
+#: templates/emails/wareferry-batches-expiring.php:68
+msgid "See every batch in the store admin"
+msgstr ""
+
+#: templates/order/wareferry-tracking-plain.php:16
+#: templates/order/wareferry-tracking.php:17
+msgid "Shipment tracking"
+msgstr ""
+
+#. translators: %s: date.
+#: templates/single-product/wareferry-best-before.php:18
+#, php-format
+msgid "Best before: %s or later"
+msgstr ""
+
+#: wareferry-for-bigblue.php:135
+msgid "Wareferry for Bigblue is missing its autoloader. Please reinstall the plugin from a release package."
+msgstr ""
+
+#: src/Core/Admin/SettingsIntegration.php
+msgid "Order reference prefix"
+msgstr ""
+
+#. translators: %d: maximum number of characters.
+#: src/Core/Admin/SettingsIntegration.php
+#, php-format
+msgid "Optional. Goes before the order number in the reference sent to the warehouse (for example SHOP1-1234). Use it when several stores share one warehouse account, or after reinstalling the store: warehouses can reject a reference they have seen before, even from a cancelled order. Letters, digits, hyphens and underscores, up to %d characters. Orders already sent keep their reference."
+msgstr ""
+
+#: src/Core/Order/CancelOnClose.php
+msgid "The order was closed in the store: asking the warehouse to cancel it."
+msgstr ""
+
+#: src/Core/Order/FailureNotice.php
+msgid "no reason given"
+msgstr ""
+
+#. translators: 1: order number, 2: fulfiller name.
+#: src/Core/Order/FailureNotice.php
+#, php-format
+msgid "Order #%1$s was not accepted by %2$s"
+msgstr ""
+
+#. translators: 1: order number, 2: fulfiller name, 3: reason, 4: link to the order.
+#: src/Core/Order/FailureNotice.php
+#, php-format
+msgid ""
+"Order #%1$s could not be sent to %2$s, which answered: %3$s\n"
+"\n"
+"The order will not be sent again on its own. Fix the problem and press \"Send\" on the order:\n"
+"%4$s"
+msgstr ""
+
+#. translators: %s: the error message.
+#: src/Premium/Core/Automation.php
+#, php-format
+msgid "Unexpected error while checking the order: %s"
+msgstr ""
