@@ -11,6 +11,7 @@ use WC_Order;
 use WP_Post;
 use Wareferry\Bigblue\Core\Order\FulfilmentState;
 use Wareferry\Bigblue\Core\Order\ShipmentRecord;
+use Wareferry\Bigblue\Core\Products\Assignment;
 use Wareferry\Bigblue\Core\Products\FulfillerRegistry;
 
 defined( 'ABSPATH' ) || exit;
@@ -107,9 +108,23 @@ final class FamilyLayer {
 		add_action( 'manage_woocommerce_page_wc-orders_custom_column', array( $this, 'render_hpos_cell' ), 10, 2 );
 		add_filter( 'manage_edit-shop_order_columns', array( $this, 'add_column' ) );
 		add_action( 'manage_shop_order_posts_custom_column', array( $this, 'render_legacy_cell' ), 10, 2 );
+		add_filter( 'woocommerce_hidden_order_itemmeta', array( $this, 'hide_item_meta' ) );
 
 		( new Conflicts() )->register();
 		( new MigrationAssistant() )->register();
+	}
+
+	/**
+	 * Keeps the fulfiller that routing stores on each order line out of the order screen.
+	 *
+	 * @param mixed $keys Hidden item meta keys.
+	 * @return array<int, string>
+	 */
+	public function hide_item_meta( $keys ): array {
+		$keys   = is_array( $keys ) ? $keys : array();
+		$keys[] = Assignment::META_FULFILLER;
+
+		return $keys;
 	}
 
 	/**

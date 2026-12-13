@@ -1326,3 +1326,15 @@ msgstr ""
 #, php-format
 msgid "Unexpected error while checking the order: %s"
 msgstr ""
+
+#. translators: %s: PHP code to add to wp-config.php.
+#: src/Core/Admin/ConnectionTester.php
+#, php-format
+msgid "Connected to the simulated warehouse: no request left this site, so your credentials were not checked. To test them, add %s to wp-config.php."
+msgstr ""
+
+#. translators: %s: PHP code to add to wp-config.php.
+#: src/Core/Admin/SettingsIntegration.php
+#, php-format
+msgid "This is a local or development site, so orders, lists and the connection test use a simulated warehouse and nothing is sent. To use the real API, add %s to wp-config.php."
+msgstr ""

@@ -93,6 +93,7 @@ return array(
     'Wareferry\\Bigblue\\Premium\\Core\\ExpiryEmail' => $baseDir . '/src/Premium/Core/ExpiryEmail.php',
     'Wareferry\\Bigblue\\Premium\\Core\\MigrationPro' => $baseDir . '/src/Premium/Core/MigrationPro.php',
     'Wareferry\\Bigblue\\Premium\\Core\\PartialShipmentEmail' => $baseDir . '/src/Premium/Core/PartialShipmentEmail.php',
+    'Wareferry\\Bigblue\\Premium\\Core\\PartialShipmentNotifier' => $baseDir . '/src/Premium/Core/PartialShipmentNotifier.php',
     'Wareferry\\Bigblue\\Premium\\Core\\ProductRegistrar' => $baseDir . '/src/Premium/Core/ProductRegistrar.php',
     'Wareferry\\Bigblue\\Premium\\Core\\Router' => $baseDir . '/src/Premium/Core/Router.php',
     'Wareferry\\Bigblue\\Premium\\Core\\RoutingSettings' => $baseDir . '/src/Premium/Core/RoutingSettings.php',

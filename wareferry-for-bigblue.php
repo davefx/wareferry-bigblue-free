@@ -4,7 +4,7 @@
  * Plugin Name:          Wareferry for Bigblue
  * Plugin URI:           https://davefx.com/
  * Description:          Send WooCommerce orders to your Bigblue fulfilment warehouse and track them until delivery. Not affiliated with or endorsed by Bigblue.
- * Version:              0.1.2
+ * Version:              0.1.3
  * Requires at least:    7.0
  * Requires PHP:         7.4
  * Requires Plugins:     woocommerce
@@ -44,7 +44,7 @@ defined( 'ABSPATH' ) || exit;
 if ( function_exists( 'wfbigblue_fs' ) ) {
     wfbigblue_fs()->set_basename( false, __FILE__ );
 } else {
-    define( 'WFBIGBLUE_VERSION', '0.1.2' );
+    define( 'WFBIGBLUE_VERSION', '0.1.3' );
     define( 'WFBIGBLUE_PLUGIN_FILE', __FILE__ );
     define( 'WFBIGBLUE_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
     define( 'WFBIGBLUE_PLUGIN_URL', plugin_dir_url( __FILE__ ) );

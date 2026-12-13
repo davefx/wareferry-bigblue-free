@@ -10,6 +10,7 @@ namespace Wareferry\Bigblue\Core\Admin;
 use Throwable;
 use Wareferry\Bigblue\Core\Fulfilment\ApiException;
 use Wareferry\Bigblue\Core\Fulfilment\FulfilmentClientInterface;
+use Wareferry\Bigblue\Core\Fulfilment\Mock\MockFulfilmentClient;
 
 defined( 'ABSPATH' ) || exit;
 
@@ -92,7 +93,21 @@ final class ConnectionTester {
 	 */
 	public static function result( callable $client_factory ): array {
 		try {
-			$client_factory()->test_connection();
+			$client = $client_factory();
+			$client->test_connection();
+
+			if ( $client instanceof MockFulfilmentClient ) {
+				return array(
+					'success' => true,
+					'data'    => array(
+						'message' => sprintf(
+							/* translators: %s: PHP code to add to wp-config.php. */
+							__( 'Connected to the simulated warehouse: no request left this site, so your credentials were not checked. To test them, add %s to wp-config.php.', 'wareferry-for-bigblue' ),
+							"define( 'WFBIGBLUE_MOCK_API', false );"
+						),
+					),
+				);
+			}
 
 			return array(
 				'success' => true,

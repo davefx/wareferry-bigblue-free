@@ -68,8 +68,8 @@ final class OrderFulfilment {
 	}
 
 	/**
-	 * Moves to another state, with an order note. Returns false (and changes nothing) when the
-	 * move is not allowed.
+	 * Moves to another state, with an order note when the state really changes. Returns false
+	 * (and changes nothing) when the move is not allowed.
 	 *
 	 * @param string $to   Next state.
 	 * @param string $note Order note (plain text), or '' for none.
@@ -87,7 +87,9 @@ final class OrderFulfilment {
 			$this->order->update_meta_data( self::SENDING_AT, (string) time() );
 		}
 
-		if ( '' !== $note ) {
+		// A check that finds the same state again says nothing new: no note, or a shipped order
+		// would get one on every tracking check until it is delivered.
+		if ( '' !== $note && $from !== $to ) {
 			$this->order->add_order_note( $note );
 		}
 

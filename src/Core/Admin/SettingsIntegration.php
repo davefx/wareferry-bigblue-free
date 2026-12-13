@@ -86,6 +86,19 @@ class SettingsIntegration extends WC_Integration {
                 );
             }
         }
+        if ( Plugin::use_mock_api() ) {
+            $fields = array(
+                'simulation_notice' => array(
+                    'title'       => __( 'Simulated warehouse', 'wareferry-for-bigblue' ),
+                    'type'        => 'title',
+                    'description' => sprintf( 
+                        /* translators: %s: PHP code to add to wp-config.php. */
+                        __( 'This is a local or development site, so orders, lists and the connection test use a simulated warehouse and nothing is sent. To use the real API, add %s to wp-config.php.', 'wareferry-for-bigblue' ),
+                        "<code>define( 'WFBIGBLUE_MOCK_API', false );</code>"
+                     ),
+                ),
+            ) + $fields;
+        }
         $client = ( $this->is_settings_screen() ? $this->client_for_lists() : null );
         $fields['fulfilment_title'] = array(
             'title' => __( 'Fulfilment', 'wareferry-for-bigblue' ),
@@ -315,7 +328,8 @@ class SettingsIntegration extends WC_Integration {
      * @param string $name List name.
      */
     private function cache_key( string $name ) : string {
-        return 'wfbigblue_list_' . $name;
+        // Simulated and real lists are cached apart, so switching never shows the wrong one.
+        return 'wfbigblue_list_' . $name . (( Plugin::use_mock_api() ? '_mock' : '' ));
     }
 
     /**
